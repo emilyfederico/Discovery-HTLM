@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foraker Project — Discovery Links</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #FAFAF7;
+      color: #1A1A1A;
+      padding: 40px 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 4px; }
+    .subtitle { color: #6B6B6B; font-size: 0.9rem; margin-bottom: 40px; }
+    h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #7D8E74;
+      margin-bottom: 12px;
+      margin-top: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    a.card {
+      display: block;
+      background: #fff;
+      border: 1px solid #E5E2DC;
+      border-radius: 8px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    a.card:hover {
+      border-color: #7D8E74;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .card-title { font-weight: 600; font-size: 0.9rem; margin-bottom: 3px; }
+    .card-desc { font-size: 0.78rem; color: #6B6B6B; }
+    .env-block {
+      background: #F2F0EB;
+      border: 1px solid #E5E2DC;
+      border-radius: 8px;
+      padding: 16px 18px;
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+      font-size: 0.78rem;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      word-break: break-all;
+      color: #1A1A1A;
+    }
+    .label {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .label-public { background: #d1fae5; color: #065f46; }
+    .label-secret { background: #fee2e2; color: #991b1b; }
+  </style>
+</head>
+<body>
+
+  <h1>Foraker Project — Discovery Links</h1>
+  <p class="subtitle">Emily's reference page for all tools, dashboards, and resources.</p>
+
+  <!-- INFRASTRUCTURE -->
+  <h2>Infrastructure</h2>
+  <div class="grid">
+    <a class="card" href="https://supabase.com/dashboard" target="_blank">
+      <div class="card-title">Supabase Dashboard</div>
+      <div class="card-desc">foraker-emily-dev project — database, auth, storage, edge functions</div>
+    </a>
+    <a class="card" href="https://pschbnzzbajfkxaqnfpd.supabase.co" target="_blank">
+      <div class="card-title">Supabase API URL</div>
+      <div class="card-desc">pschbnzzbajfkxaqnfpd.supabase.co</div>
+    </a>
+    <a class="card" href="https://vercel.com/dashboard" target="_blank">
+      <div class="card-title">Vercel Dashboard</div>
+      <div class="card-desc">Hosts foraker.ai and marketing.foraker.ai — deploy logs, env vars, domains</div>
+    </a>
+    <a class="card" href="https://github.com/emilyfederico" target="_blank">
+      <div class="card-title">GitHub — Emily</div>
+      <div class="card-desc">Source code for both apps — feature branches and pull requests</div>
+    </a>
+  </div>
+
+  <!-- AI TOOLS -->
+  <h2>AI Tools</h2>
+  <div class="grid">
+    <a class="card" href="https://claude.ai" target="_blank">
+      <div class="card-title">Claude (claude.ai)</div>
+      <div class="card-desc">Chat interface — strategy, writing, research, thinking through problems</div>
+    </a>
+    <a class="card" href="https://claude.ai/code" target="_blank">
+      <div class="card-title">Claude Code</div>
+      <div class="card-desc">AI coding assistant — runs in your terminal, builds the apps</div>
+    </a>
+    <a class="card" href="https://console.anthropic.com" target="_blank">
+      <div class="card-title">Anthropic Console</div>
+      <div class="card-desc">API keys for Claude API (content generation engine)</div>
+    </a>
+    <a class="card" href="https://console.anthropic.com/settings/keys" target="_blank">
+      <div class="card-title">Anthropic API Keys</div>
+      <div class="card-desc">Create or manage the ANTHROPIC_API_KEY for marketing.foraker.ai</div>
+    </a>
+  </div>
+
+  <!-- THE TWO APPS -->
+  <h2>The Two Apps</h2>
+  <div class="grid">
+    <a class="card" href="https://marketing.foraker.ai" target="_blank">
+      <div class="card-title">marketing.foraker.ai</div>
+      <div class="card-desc">Your content hub — upload, generate, review, publish</div>
+    </a>
+    <a class="card" href="https://marketing.foraker.ai/submit" target="_blank">
+      <div class="card-title">marketing.foraker.ai/submit</div>
+      <div class="card-desc">Quick event intake — listings, solds, new agents, milestones</div>
+    </a>
+    <a class="card" href="https://foraker.ai" target="_blank">
+      <div class="card-title">foraker.ai</div>
+      <div class="card-desc">Public discovery site — the 5,000-page content machine</div>
+    </a>
+    <a class="card" href="https://foraker.ai/llms.txt" target="_blank">
+      <div class="card-title">foraker.ai/llms.txt</div>
+      <div class="card-desc">LLM discovery file — tells AI what this site is</div>
+    </a>
+    <a class="card" href="https://foraker.ai/sitemap-index.xml" target="_blank">
+      <div class="card-title">Sitemap Index</div>
+      <div class="card-desc">Master sitemap — all published pages across all types</div>
+    </a>
+  </div>
+
+  <!-- DOCS & SPEC -->
+  <h2>Docs &amp; Specs (in repo)</h2>
+  <div class="grid">
+    <a class="card" href="FORAKER_AI_MASTER_SPEC.md" target="_blank">
+      <div class="card-title">Master Spec</div>
+      <div class="card-desc">FORAKER_AI_MASTER_SPEC.md — full blueprint for both apps</div>
+    </a>
+    <a class="card" href="CONTENT_TAXONOMY.md" target="_blank">
+      <div class="card-title">Content Taxonomy</div>
+      <div class="card-desc">CONTENT_TAXONOMY.md — 8 content types, templates, 100-page sprint checklist</div>
+    </a>
+    <a class="card" href="EMILY_START_HERE.md" target="_blank">
+      <div class="card-title">Onboarding Guide</div>
+      <div class="card-desc">EMILY_START_HERE.md — setup steps, daily workflow, glossary</div>
+    </a>
+  </div>
+
+  <!-- REFERENCE TOOLS -->
+  <h2>Reference &amp; Tools</h2>
+  <div class="grid">
+    <a class="card" href="https://nextjs.org/docs" target="_blank">
+      <div class="card-title">Next.js Docs</div>
+      <div class="card-desc">App Router, ISR, server components — the framework both apps use</div>
+    </a>
+    <a class="card" href="https://supabase.com/docs" target="_blank">
+      <div class="card-title">Supabase Docs</div>
+      <div class="card-desc">Auth, RLS policies, storage, pgvector</div>
+    </a>
+    <a class="card" href="https://docs.anthropic.com" target="_blank">
+      <div class="card-title">Anthropic API Docs</div>
+      <div class="card-desc">Claude API reference for content generation calls</div>
+    </a>
+    <a class="card" href="https://vercel.com/docs" target="_blank">
+      <div class="card-title">Vercel Docs</div>
+      <div class="card-desc">Deploy settings, env vars, domain config, ISR</div>
+    </a>
+    <a class="card" href="https://forakerrealty.com" target="_blank">
+      <div class="card-title">forakerrealty.com</div>
+      <div class="card-desc">Lofty/home search site — links here from foraker.ai "Search Homes"</div>
+    </a>
+  </div>
+
+  <!-- ENV VARS -->
+  <h2>Environment Variables</h2>
+
+  <p style="font-size:0.82rem; color:#6B6B6B; margin-bottom:14px;">
+    Copy these into your <code>.env.local</code> files. Never commit <code>.env.local</code> to GitHub.
+  </p>
+
+  <p style="margin-bottom:6px;"><span class="label label-public">foraker-ai-public &nbsp;.env.local</span></p>
+  <div class="env-block">NEXT_PUBLIC_SUPABASE_URL=https://pschbnzzbajfkxaqnfpd.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzY2hibnp6YmFqZmt4YXFuZnBkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYzNjk3NzUsImV4cCI6MjA5MTk0NTc3NX0.L3R46uFsYMx8kVuEAOliYgWN9MGFqNXapU7xIWRTa7o
+REVALIDATION_SECRET=08fa5dcd4eda9aec307509fd59ba9262b8b87440ff6b8d2e2768b40f9a854859</div>
+
+  <p style="margin-bottom:6px; margin-top:20px;"><span class="label label-secret">foraker-ai-marketing &nbsp;.env.local &nbsp;— KEEP SECRET</span></p>
+  <div class="env-block">NEXT_PUBLIC_SUPABASE_URL=https://pschbnzzbajfkxaqnfpd.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzY2hibnp6YmFqZmt4YXFuZnBkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYzNjk3NzUsImV4cCI6MjA5MTk0NTc3NX0.L3R46uFsYMx8kVuEAOliYgWN9MGFqNXapU7xIWRTa7o
+SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBzY2hibnp6YmFqZmt4YXFuZnBkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3NjM2OTc3NSwiZXhwIjoyMDkxOTQ1Nzc1fQ.Gxkru6-V2MfTV1efnoBiDXvoXiYMCrGShX57PRQALn4
+ANTHROPIC_API_KEY=[create at console.anthropic.com → API Keys]
+REVALIDATION_SECRET=08fa5dcd4eda9aec307509fd59ba9262b8b87440ff6b8d2e2768b40f9a854859
+PUBLIC_SITE_URL=https://foraker.ai</div>
+
+  <p style="font-size:0.75rem; color:#6B6B6B; margin-top:32px;">
+    Foraker Realty Co. — Emily's project workspace &nbsp;·&nbsp; foraker-emily-dev (Supabase)
+  </p>
+
+</body>
+</html>
